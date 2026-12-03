@@ -286,7 +286,7 @@ footer { padding: 2rem 0 3rem; border-top: 1px solid var(--line); color: var(--m
         <article class="card">
           <span class="tag">Post-quantum cryptography</span><span class="tag">Ongoing</span>
           <h3>Post-quantum pairing for IoT devices</h3>
-          <p>A password-authenticated pairing protocol for devices without a public-key infrastructure, built on ML-KEM. Manuscript in preparation.</p>
+          <p>Two IoT devices that share only a short PIN pair without certificates, using published post-quantum parts (ML-KEM-768, or ML-KEM-512 on constrained devices). A device with the wrong PIN is never told: it receives plausible decoy sensor readings, while the honest device detects the mismatch. Attacking my own earlier version showed it leaked the PIN offline; version 0.3 closes that leak. On 46 real sensor series, an attacker's advantage at telling decoy from real readings is 0.04 after two records and 0.07 after four. Python, 200+ tests; the security proof is still open. Manuscript in preparation.</p>
         </article>
         <article class="card">
           <span class="tag">Fintech</span><span class="tag">2026</span>
@@ -428,7 +428,7 @@ footer { padding: 2rem 0 3rem; border-top: 1px solid var(--line); color: var(--m
 
 <footer>
   <div class="wrap">
-    <p>© 2026 Arian Nuhan · Dhaka, Bangladesh · Last updated 1 December 2026</p>
+    <p>© 2026 Arian Nuhan · Dhaka, Bangladesh · Last updated 4 December 2026</p>
   </div>
 </footer>
 </body>
