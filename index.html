@@ -272,8 +272,8 @@ footer { padding: 2rem 0 3rem; border-top: 1px solid var(--line); color: var(--m
         <p class="meta">2026 · Code available on request</p>
         <p>An inline moderation proxy between a user and a social platform: layered heuristics, a custom text classifier and a CLIP-based vision channel produce allow / blur / block decisions under a fail-soft policy, where a wrong blur is recoverable in one click.</p>
         <ul>
-          <li>F1 0.82 (precision 0.75, recall 0.90) on about 11,000 held-out posts from five real-world corpora; benign hard-removals cut by about 46%.</li>
-          <li>Adversarial obfuscation (leetspeak, spacing, vowel-dropping) lowered recall to 0.76; training-time augmentation restored it to 0.93, and 0.88 on an unseen attack family.</li>
+          <li>F1 0.82 (precision 0.77, recall 0.88) on about 11,000 held-out posts from five real-world corpora; benign hard-removals cut by about 46%.</li>
+          <li>Adversarial obfuscation (leetspeak, spacing, vowel-dropping) lowered recall to 0.76. Normalising disguised text back to plain text before scoring holds recall at 0.85, against 0.88 on clean text, without over-flagging harmless posts.</li>
         </ul>
       </article>
 
@@ -335,7 +335,7 @@ footer { padding: 2rem 0 3rem; border-top: 1px solid var(--line); color: var(--m
       <li><span class="when">May 2025 – present</span><div><h3>Research Assistant to Dr. Mohammad Rafiqul Islam</h3><p class="muted small">Employed by Dr. Islam, Assistant Professor at the BRAC Institute of Languages, BRAC University</p></div></li>
       <li><span class="when">Jan 2026 – Nov 2026</span><div><h3>Software Developer (freelance), TechSerm</h3><p class="muted small">Production AI software: a multi-tenant pharmacy platform (Laravel, React Native) with LLM-powered medicine search and image recognition in English and Bangla, plus point-of-sale, donations and media-archive applications.</p></div></li>
       <li><span class="when">Feb 2025 – Jan 2026</span><div><h3>Adjunct Lecturer, Department of Computer Science and Engineering</h3><p class="muted small">BRAC University · taught Algorithms (CSE221), Operating Systems (CSE321) and Computer Graphics (CSE423)</p></div></li>
-      <li><span class="when">Mar 2025 – Nov 2025</span><div><h3>Software Developer (freelance), Quanteron</h3><p class="muted small">Application software and server-side backend services</p></div></li>
+      <li><span class="when">Mar 2025 – Nov 2025</span><div><h3>Research Developer (freelance), Quanteron</h3><p class="muted small">Application software and server-side backend services</p></div></li>
       <li><span class="when">Sep 2023 – Oct 2024</span><div><h3>Student Tutor, Discrete Mathematics</h3><p class="muted small">BRAC University</p></div></li>
       <li><span class="when">Aug 2019 – Feb 2020</span><div><h3>IELTS, YLE and O Level Teacher</h3><p class="muted small">British Council Bangladesh</p></div></li>
       <li><span class="when">Feb 2019 – Aug 2022</span><div><h3>Head of Computer Science and Senior Teacher</h3><p class="muted small">Rosedale International English School, Khulna</p></div></li>
@@ -428,7 +428,7 @@ footer { padding: 2rem 0 3rem; border-top: 1px solid var(--line); color: var(--m
 
 <footer>
   <div class="wrap">
-    <p>© 2026 Arian Nuhan · Dhaka, Bangladesh · Last updated 4 December 2026</p>
+    <p>© 2026 Arian Nuhan · Dhaka, Bangladesh · Last updated 16 December 2026</p>
   </div>
 </footer>
 </body>
